@@ -9,7 +9,7 @@ A página apresenta a proposta de valor do escritório, diferenciais, serviços,
 - `index.html` — página única em português do Brasil
 - `styles.css` — identidade visual, layout responsivo e acessibilidade
 - `script.js` — menu mobile, rolagem suave, animações e validação do formulário
-- `favicon.svg` — monograma MM
+- `favicon.svg` e `favicon.ico` — monograma MM
 
 ## Publicação
 
