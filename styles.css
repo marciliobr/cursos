@@ -33,13 +33,13 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 0.75rem);
+  background: #050505;
 }
 
 body {
   margin: 0;
-  padding-bottom: 4.5rem;
   color: var(--ink);
-  background: var(--ivory);
+  background: #050505;
   font-family: var(--font-sans);
   font-size: 1.0625rem;
   line-height: 1.65;
