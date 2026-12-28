@@ -9,7 +9,10 @@ Com 20 anos de experiência, o escritório ajuda empresas e pessoas a pagar o m�
 - `index.html` — página única em português do Brasil
 - `styles.css` — identidade visual em preto, grafite e dourado
 - `script.js` — menu mobile, rolagem suave, animações e envio do formulário pelo WhatsApp
-- `favicon.svg` e `favicon.ico` — caduceu e monograma MM
+- `assets/logo.webp` e `assets/logo.png` — logo oficial com fundo transparente
+- `assets/logo-mark.webp` e `assets/logo-mark.png` — recorte do caduceu e do monograma MM para o cabeçalho
+- `favicon.png`, `favicon-32.png`, `favicon.ico` e `apple-touch-icon.png` — ícones gerados a partir da logo com fundo preto
+- `assets/og-image.png` — imagem de prévia social
 
 ## Canais
 

@@ -10,8 +10,20 @@
   <meta property="og:description" content="Contabilidade que impulsiona resultados. Gestão, estratégia e resultados.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:url" content="https://marciliobr.github.io/cursos/">
+  <meta property="og:image" content="https://marciliobr.github.io/cursos/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo da MM Contabilidade: caduceu, monograma MM e o lema Gestão, Estratégia e Resultados">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MM Contabilidade e Gestão">
+  <meta name="twitter:description" content="Contabilidade que impulsiona resultados. Gestão, estratégia e resultados.">
+  <meta name="twitter:image" content="https://marciliobr.github.io/cursos/assets/og-image.png">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="alternate icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/logo.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -23,18 +35,10 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#inicio" aria-label="MM Contabilidade e Gestão, início">
-        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-          <circle cx="32" cy="32" r="31" fill="#0a0a0a"/>
-          <circle cx="32" cy="32" r="28.5" fill="none" stroke="#d4af37" stroke-width="2"/>
-          <g fill="none" stroke="#d4af37" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M32 13.2v20.5"/>
-            <path d="M32 15.4c-7-5.6-15.2-4.6-19.2 1.1 5.6-.5 10.8 1.5 14.8 5.4"/>
-            <path d="M32 15.4c7-5.6 15.2-4.6 19.2 1.1-5.6-.5-10.8 1.5-14.8 5.4"/>
-            <path d="M32 19.2c-5 2.3-5 6.4 0 8.5 5 2.1 5 6.2 0 8.4"/>
-            <path d="M32 19.2c5 2.3 5 6.4 0 8.5-5 2.1-5 6.2 0 8.4"/>
-          </g>
-          <text x="32" y="50.2" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#d4af37">MM</text>
-        </svg>
+        <picture>
+          <source srcset="assets/logo-mark.webp" type="image/webp">
+          <img class="brand-mark" src="assets/logo-mark.png" width="512" height="512" alt="">
+        </picture>
         <span class="brand-text">
           <strong>MM Contabilidade e Gestão</strong>
           <span>Gestão • Estratégia • Resultados</span>
@@ -84,22 +88,11 @@
           </ul>
         </div>
 
-        <aside class="hero-emblem" aria-label="Emblema MM Contabilidade e Gestão">
-          <svg viewBox="0 0 280 280" role="img" aria-label="Caduceu da contabilidade e monograma MM">
-            <circle cx="140" cy="140" r="136" fill="#0a0a0a"/>
-            <circle cx="140" cy="140" r="128" fill="none" stroke="#d4af37" stroke-width="3"/>
-            <circle cx="140" cy="140" r="120" fill="none" stroke="#d4af37" stroke-width="1"/>
-            <g fill="none" stroke="#d4af37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M140 48v78"/>
-              <path d="M140 58c-28-22-62-18-80 4 22-2 44 6 62 22"/>
-              <path d="M140 58c28-22 62-18 80 4-22-2-44 6-62 22"/>
-              <path d="M140 72c-20 10-20 26 0 36 20 10 20 26 0 36"/>
-              <path d="M140 72c20 10 20 26 0 36-20 10-20 26 0 36"/>
-            </g>
-            <text x="140" y="188" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#d4af37">MM</text>
-            <text x="140" y="216" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#e8c766">Contabilidade e Gestão</text>
-          </svg>
-          <p>Gestão • Estratégia • Resultados</p>
+        <aside class="hero-emblem" aria-label="Logo oficial da MM Contabilidade">
+          <picture>
+            <source srcset="assets/logo.webp" type="image/webp">
+            <img src="assets/logo.png" width="960" height="938" alt="MM Contabilidade: caduceu, monograma MM e o lema Gestão, Estratégia e Resultados">
+          </picture>
         </aside>
       </div>
     </section>
@@ -294,23 +287,11 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <a class="brand" href="#inicio">
-            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-              <circle cx="32" cy="32" r="31" fill="#0a0a0a"/>
-              <circle cx="32" cy="32" r="28.5" fill="none" stroke="#d4af37" stroke-width="2"/>
-              <g fill="none" stroke="#d4af37" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M32 13.2v20.5"/>
-                <path d="M32 15.4c-7-5.6-15.2-4.6-19.2 1.1 5.6-.5 10.8 1.5 14.8 5.4"/>
-                <path d="M32 15.4c7-5.6 15.2-4.6 19.2 1.1-5.6-.5-10.8 1.5-14.8 5.4"/>
-                <path d="M32 19.2c-5 2.3-5 6.4 0 8.5 5 2.1 5 6.2 0 8.4"/>
-                <path d="M32 19.2c5 2.3 5 6.4 0 8.5-5 2.1-5 6.2 0 8.4"/>
-              </g>
-              <text x="32" y="50.2" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#d4af37">MM</text>
-            </svg>
-            <span class="brand-text">
-              <strong>MM Contabilidade e Gestão</strong>
-              <span>Gestão • Estratégia • Resultados</span>
-            </span>
+          <a class="brand footer-brand" href="#inicio" aria-label="MM Contabilidade e Gestão, início">
+            <picture>
+              <source srcset="assets/logo.webp" type="image/webp">
+              <img class="footer-logo" src="assets/logo.png" width="960" height="938" alt="MM Contabilidade e Gestão">
+            </picture>
           </a>
           <p>Contabilidade que impulsiona resultados, com 20 anos de experiência e foco em economia lícita de impostos.</p>
         </div>
