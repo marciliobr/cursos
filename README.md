@@ -1,22 +1,23 @@
 # MM Contabilidade e Gestão
 
-Site institucional estático da **MM Contabilidade e Gestão**, escritório de contabilidade consultiva e gestão empresarial.
+Site institucional estático da **MM Contabilidade e Gestão**.
 
-A página apresenta a proposta de valor do escritório, diferenciais, serviços, metodologia de atendimento e um formulário de contato demonstrativo.
+Com 20 anos de experiência, o escritório ajuda empresas e pessoas a pagar o mínimo de imposto possível, de forma lícita, com controle, planejamento e transparência. A página apresenta a proposta **Contabilidade que impulsiona resultados**, os serviços reais e os canais oficiais de atendimento.
 
 ## Arquivos
 
 - `index.html` — página única em português do Brasil
-- `styles.css` — identidade visual, layout responsivo e acessibilidade
-- `script.js` — menu mobile, rolagem suave, animações e validação do formulário
-- `favicon.svg` e `favicon.ico` — monograma MM
+- `styles.css` — identidade visual em preto, grafite e dourado
+- `script.js` — menu mobile, rolagem suave, animações e envio do formulário pelo WhatsApp
+- `favicon.svg` e `favicon.ico` — caduceu e monograma MM
+
+## Canais
+
+- WhatsApp: [(74) 99920-7278](https://wa.me/5574999207278)
+- Instagram: [@mmcontabilidadeegestao](https://www.instagram.com/mmcontabilidadeegestao/)
 
 ## Publicação
 
 O site é servido pelo GitHub Pages a partir da branch `main`, na raiz do repositório (`/`).
 
 URL: [https://marciliobr.github.io/cursos/](https://marciliobr.github.io/cursos/)
-
-## Personalização
-
-Os dados de contato (e-mail, telefone, WhatsApp, endereço e horário) são ilustrativos e devem ser substituídos pelos canais oficiais do escritório.

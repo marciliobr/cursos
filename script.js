@@ -2,11 +2,12 @@
   const header = document.querySelector(".site-header");
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.querySelector(".site-nav");
-  const navLinks = document.querySelectorAll('.site-nav a[href^="#"]');
+  const navLinks = document.querySelectorAll(".site-nav a");
   const form = document.querySelector("#contato-form");
   const statusBox = document.querySelector("#form-status");
   const yearEl = document.querySelector("#ano-atual");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const whatsappNumber = "5574999207278";
 
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
@@ -37,7 +38,6 @@
       const expanded = toggle.getAttribute("aria-expanded") === "true";
       if (expanded) {
         closeMenu();
-        toggle.setAttribute("aria-label", "Abrir menu");
       } else {
         openMenu();
         toggle.setAttribute("aria-label", "Fechar menu");
@@ -133,7 +133,6 @@
   function validateForm() {
     if (!form) return false;
     const nome = form.elements.nome;
-    const email = form.elements.email;
     const telefone = form.elements.telefone;
     const assunto = form.elements.assunto;
     const mensagem = form.elements.mensagem;
@@ -145,16 +144,9 @@
       setFieldState(nome, true);
     }
 
-    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
-    if (!emailOk) {
-      valid = setFieldState(email, false, "Informe um e-mail válido.") && valid;
-    } else {
-      setFieldState(email, true);
-    }
-
     const phoneDigits = onlyDigits(telefone.value);
-    if (telefone.value.trim() && (phoneDigits.length < 10 || phoneDigits.length > 11)) {
-      valid = setFieldState(telefone, false, "Informe um telefone com DDD, ou deixe em branco.") && valid;
+    if (phoneDigits.length < 10 || phoneDigits.length > 11) {
+      valid = setFieldState(telefone, false, "Informe um WhatsApp com DDD.") && valid;
     } else {
       setFieldState(telefone, true);
     }
@@ -172,6 +164,23 @@
     }
 
     return valid;
+  }
+
+  function buildWhatsAppUrl() {
+    const nome = form.elements.nome.value.trim();
+    const empresa = form.elements.empresa.value.trim();
+    const telefone = form.elements.telefone.value.trim();
+    const assunto = form.elements.assunto.value;
+    const mensagem = form.elements.mensagem.value.trim();
+    const linhas = [
+      "Olá, MM Contabilidade e Gestão.",
+      "Nome: " + nome,
+      "WhatsApp: " + telefone,
+    ];
+    if (empresa) linhas.push("Empresa: " + empresa);
+    linhas.push("Assunto: " + assunto);
+    linhas.push("Mensagem: " + mensagem);
+    return "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(linhas.join("\n"));
   }
 
   if (form) {
@@ -196,14 +205,11 @@
         return;
       }
 
+      const url = buildWhatsAppUrl();
       statusBox.classList.add("is-visible", "is-success");
-      statusBox.textContent =
-        "Mensagem registrada neste envio demonstrativo. Em um ambiente real, a MM Contabilidade e Gestão receberia o contato pelos canais oficiais.";
-      form.reset();
-      form.querySelectorAll(".field").forEach(function (field) {
-        field.classList.remove("is-invalid");
-      });
+      statusBox.innerHTML = 'Abrindo o WhatsApp com a sua mensagem. Se a janela não abrir, <a href="' + url + '" target="_blank" rel="noopener noreferrer">toque aqui para continuar</a>.';
       statusBox.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "nearest" });
+      window.open(url, "_blank", "noopener,noreferrer");
     });
   }
 
