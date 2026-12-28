@@ -33,6 +33,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 0.75rem);
+  scroll-padding-bottom: 5.5rem;
   background: #050505;
 }
 
@@ -918,6 +919,11 @@ p {
     height: 3.3rem;
     padding: 0;
     justify-content: center;
+  }
+
+  .contact-form,
+  .contact-aside {
+    padding-right: 3.9rem;
   }
 }
 
